@@ -30,7 +30,7 @@ Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 6/20 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 7/20 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,292 · **Forks**: 251 · **Open issues**: 94 · **Contributors**: 56
+- **Stars**: 2,292 · **Forks**: 250 · **Open issues**: 94 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 127 · **Open PRs**: 13 · **Closed issues**: 73 · **Open issues**: 21 · **Commits**: 388
+- **Releases**: 14 · **Merged PRs**: 127 · **Open PRs**: 15 · **Closed issues**: 73 · **Open issues**: 21 · **Commits**: 388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-01 | 0 | 5 | 2 | 1 | 0 | 4 |
-| 90d | 2026-09-01 | 0 | 12 | 3 | 1 | 2 | 10 |
-| last180d | 2026-06-03 | 0 | 37 | 5 | 3 | 4 | 38 |
-| 360d | 2025-12-05 | 3 | 49 | 11 | 8 | 5 | 55 |
-| last720d | 2024-12-10 | 3 | 56 | 13 | 15 | 8 | 104 |
+| 30d | 2026-11-01 | 0 | 1 | 3 | 1 | 0 | 2 |
+| last60d | 2026-10-02 | 0 | 5 | 4 | 1 | 0 | 4 |
+| 90d | 2026-09-02 | 0 | 12 | 5 | 1 | 2 | 10 |
+| last180d | 2026-06-04 | 0 | 37 | 7 | 3 | 4 | 38 |
+| 360d | 2025-12-06 | 3 | 49 | 13 | 8 | 5 | 55 |
+| last720d | 2024-12-11 | 3 | 56 | 15 | 15 | 8 | 104 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for vivid lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:51:58Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:15:19Z._
