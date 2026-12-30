@@ -37,7 +37,7 @@ Total: **5,772** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,298 · **Forks**: 126 · **Open issues**: 94 · **Contributors**: 56
+- **Stars**: 2,299 · **Forks**: 125 · **Open issues**: 94 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **5,772** lines of code across **51** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 7 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 2 | 8 | 1 | 0 | 2 |
-| 90d | 2026-09-30 | 0 | 6 | 9 | 1 | 0 | 5 |
-| last180d | 2026-07-02 | 0 | 37 | 12 | 3 | 4 | 38 |
-| 360d | 2026-01-03 | 3 | 48 | 17 | 6 | 5 | 54 |
-| last720d | 2025-01-08 | 3 | 54 | 20 | 13 | 8 | 99 |
+| 30d | 2026-11-30 | 0 | 0 | 7 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 2 | 8 | 1 | 0 | 2 |
+| 90d | 2026-10-01 | 0 | 5 | 9 | 1 | 0 | 5 |
+| last180d | 2026-07-03 | 0 | 37 | 12 | 3 | 4 | 38 |
+| 360d | 2026-01-04 | 3 | 48 | 17 | 6 | 5 | 54 |
+| last720d | 2025-01-09 | 3 | 54 | 20 | 13 | 8 | 99 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for vivid lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:02:18Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:46Z._
